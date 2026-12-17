@@ -3,43 +3,43 @@
 /* === HEADING UTILS === */
 .text-heading-xl {
   font-size: var(--font-size-6xl);
-  font-weight: bold;
+  font-weight: var(--font-weight-medium);
 }
 
 h1, .text-heading-h1 {
   font-size: var(--text-heading-h1-size);
-  font-weight: var(--text-heading-h1-weight);
+  font-weight: var(--font-weight-medium);
   line-height: var(--text-heading-h1-line);
 }
 
 h2, .text-heading-h2 {
   font-size: var(--text-heading-h2-size);
-  font-weight: var(--text-heading-h2-weight);
-  line-height: var(--text-heading-h2-line);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-base);
 }
 
 h3, .text-heading-h3 {
   font-size: var(--text-heading-h3-size);
-  font-weight: var(--text-heading-h3-weight);
-  line-height: var(--text-heading-h3-line);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-base);
 }
 
 h4, .text-heading-h4 {
   font-size: var(--text-heading-h4-size);
-  font-weight: var(--text-heading-h4-weight);
-  line-height: var(--text-heading-h4-line);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-base);
 }
 
 h5, .text-heading-h5 {
   font-size: var(--text-heading-h5-size);
-  font-weight: var(--text-heading-h5-weight);
-  line-height: var(--text-heading-h5-line);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-base);
 }
 
 h6, .text-heading-h6 {
   font-size: var(--text-heading-h6-size);
-  font-weight: var(--text-heading-h6-weight);
-  line-height: var(--text-heading-h6-line);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-base);
 }
 
 /* === BODY UTILS === */
