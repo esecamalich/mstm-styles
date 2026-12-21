@@ -15,7 +15,7 @@ h1, .text-heading-h1 {
 h2, .text-heading-h2 {
   font-size: var(--text-heading-h2-size);
   font-weight: var(--font-weight-medium);
-  line-height: var(--line-height-tight);
+  line-height: var(--line-height-base);
 }
 
 h3, .text-heading-h3 {
